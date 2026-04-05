@@ -1,0 +1,12 @@
+{
+  "name": "meetv-live-server",
+  "version": "1.0.0",
+  "description": "Live streaming server for MeeTV",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "node-media-server": "^2.6.2"
+  }
+}
